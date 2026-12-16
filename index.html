@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Request an Appointment | Shamsul Huda</title>
+<meta name="description" content="Request a service appointment from Shamsul Huda. Texting is optional.">
+<style>
+:root{--ink:#1d2433;--muted:#566074;--line:#d9deea;--bg:#f5f7fb;--brand:#1f4fd8}
+*{box-sizing:border-box}body{margin:0;font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+header,footer{background:#fff;border-bottom:1px solid var(--line)}footer{border:0;border-top:1px solid var(--line);margin-top:40px}
+.wrap{max-width:760px;margin:0 auto;padding:16px 20px}header .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between}
+.logo{font-weight:700;font-size:1.15rem;color:var(--ink);text-decoration:none}nav a{margin-right:16px;color:var(--brand)}
+main.wrap{padding-top:28px}h1{font-size:1.8rem;line-height:1.25;margin:.2em 0 .4em}h2{font-size:1.2rem;margin:1.6em 0 .4em}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:20px;margin:20px 0}
+label{display:block;font-weight:600;margin:14px 0 4px}input[type=text],input[type=tel],input[type=email],input[type=date],select,textarea{width:100%;padding:10px;border:1px solid #b9c1d3;border-radius:6px;font:inherit;background:#fff}
+.consent{display:flex;gap:10px;align-items:flex-start;margin:18px 0;padding:14px;background:#f0f4ff;border:1px solid #c8d3f5;border-radius:8px}
+.consent input{margin-top:5px;width:20px;height:20px;flex:none}.consent label{margin:0;font-weight:400}
+button{background:var(--brand);color:#fff;border:0;border-radius:6px;padding:12px 22px;font:inherit;font-weight:600;cursor:pointer}button:hover{background:#173ca8}
+.small{font-size:.9rem;color:var(--muted)}a{color:var(--brand)}.sample{background:#f7f7f9;border-left:4px solid var(--brand);padding:10px 14px;margin:10px 0;font-style:italic}
+@media(max-width:520px){h1{font-size:1.5rem}.wrap{padding:14px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="index.html">Shamsul Huda</a>
+<nav aria-label="Main"><a href="index.html">Request an appointment</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a></nav></div></header>
+<main class="wrap">
+<h1>Request a service appointment</h1>
+<p>Tell Shamsul Huda what you need and when. We will contact you to schedule your visit.</p>
+<div class="card">
+<form action="mailto:amzbiz18@gmail.com" method="post" enctype="text/plain" id="appt">
+<label for="name">Full name</label><input type="text" id="name" name="name" autocomplete="name" required>
+<label for="phone">Mobile phone number</label><input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="(555) 555-5555" required>
+<label for="email">Email (optional)</label><input type="email" id="email" name="email" autocomplete="email">
+<label for="service">Service needed</label>
+<select id="service" name="service" required><option value="">Choose one</option><option>Repair</option><option>Installation</option><option>Inspection or estimate</option><option>Other</option></select>
+<label for="date">Preferred date</label><input type="date" id="date" name="preferred_date">
+<label for="details">Details</label><textarea id="details" name="details" rows="4"></textarea>
+<div class="consent">
+<input type="checkbox" id="sms_consent" name="sms_consent" value="yes">
+<label for="sms_consent">I agree to receive text messages from Shamsul Huda at the mobile number above about my appointment request, including a text if my call is missed and messages to schedule, confirm or change a visit. Message frequency varies. Message and data rates may apply. Reply STOP to cancel at any time, or HELP for help. Consent is not a condition of any purchase or of requesting service. See the <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms &amp; Conditions</a>.</label>
+</div>
+<button type="submit">Send request</button>
+<p class="small">Submitting opens your email app with this request addressed to Shamsul Huda. You can request an appointment without agreeing to texts; leave the box unchecked and we will use phone or email instead.</p>
+</form>
+</div>
+<h2>How our text messages work</h2>
+<p>If you call Shamsul Huda at +1 (716) 221-6758 and we miss your call, and you have agreed to texts, we may send you one text from that number to help you schedule. If you reply, we continue the conversation by text to find a time, confirm your appointment and answer questions about it. We use these messages only for scheduling and service updates, never for advertising.</p>
+<p>Example message:</p>
+<p class="sample">Shamsul Huda: Sorry we missed your call! Reply here to book a visit. Tell us what you need and a day that works. Reply STOP to opt out, HELP for help. Msg &amp; data rates may apply.</p>
+<ul>
+<li><strong>Opt out:</strong> reply <strong>STOP</strong> at any time. You will get one confirmation and no more texts.</li>
+<li><strong>Help:</strong> reply <strong>HELP</strong>, or email <a href="mailto:amzbiz18@gmail.com">amzbiz18@gmail.com</a>.</li>
+<li><strong>Cost:</strong> message and data rates may apply. Message frequency varies.</li>
+</ul>
+<p class="small">Read our <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms &amp; Conditions</a>.</p>
+
+</main>
+<footer><div class="wrap small">&copy; 2026 Shamsul Huda. Text line: +1 (716) 221-6758 &middot; <a href="mailto:amzbiz18@gmail.com">amzbiz18@gmail.com</a><br>
+<a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms &amp; Conditions</a></div></footer>
+</body>
+</html>
